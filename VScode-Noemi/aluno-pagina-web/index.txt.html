@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" 
+        content="width=device-width, initial-scale=1.0">
+        <title> Blog </title>
+        <style>
+            header { 
+                background-color: #080AA0;
+                color: #FFFFFF;
+                text-align: center;
+                min-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+            }
+            main {
+                background-color: #FFFFFF;
+                color: #080AA0;
+                text-align: justify;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+            }
+            img{
+                width: 250px;
+                height: 250px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1> Meu blog de leitura </h1>
+            <p> Vou compartilhar conhecimentos, curiosidades e o ranking dos livros mais aclamados atualmente pelas leitoras. </p>
+        <header>
+        <main>
+            <img src = "imagem-blog.jpg" alt = " Ilustração mágica de um livro aberto com estrelas, casa na árvore, rio e castelo ao fundo, cercada por moldura floral e mensagens de incentivo à leitura e à imaginação ">
+        <div>
+            <h2> Meu primeiro post </h2>
+            <p> Por: Noemi Pinheiro </p>
+            </p> Sejam bem-vindos ao nosso universo literáreo, onde cada página é uma porta para novas descobertas, cada história é uma viagem e cada leitura é uma oportunidade de enxergar o mundo com outros olhos. Aqui, as palavras ganham vida e a imaginação não conhece limites! </p>
+            <button>❤️<span> 0</span> </button>
+            <button>😑<span> 0</span> </button>
+            <button>😠<span> 0</span> </button>
+            <!-- A tag <button> cria o botão interativo na tela onde o usuário vai clicar. O ícone de coração fica fixo como parte visual do botão (o %EF%B8%8F é a codificação URL do emoji ❤️). A tag <span> isola apenas o número de curtidas. Isso é essencial para que o JavaScript consiga alterar o contador sem apagar o ícone do coração. 
+            Ou seja,o botão junta o desenho do coração e o número. O <span> funciona como uma "caixinha invisível" em volta do número 0 para separar o texto que muda (o contador) do desenho que fica parado (o coração). -->
+        </div> <!-- Tags de fechamento da estrutura da página que vieram antes no documento são o div,main e body-->
+        </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll ("button") ;
+    botoes.forEach ( function (botao) {
+        botao.addEventListener ("click", botaoClicado) ;// addEventListener e function ficam vigiando o botão. Assim que alguém clica nele, o código entra apenas na caixinha do <span> e aumenta o valor atual em +1.
+        function botaoClicado(){
+            console.log("fui clicado");
+             let texto = botao.querySelector ("span");
+            texto.textContent++;
+        }
+
+    })
+
+    
+    
+</script>
+</html>
+//
